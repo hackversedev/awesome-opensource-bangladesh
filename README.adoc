@@ -7,6 +7,16 @@ image:https://img.shields.io/github/stars/hackversedev/awesome-opensource-bangla
 
 List of Open Source projects and contributors of Bangladesh.
 
+[IMPORTANT]
+====
+This list is currently not updated.
+Last updated: Dec 4, 2023.
+====
+
+== Looking for an actively maintained list?
+
+https://github.com/sharf-shawon/Awesome-Bangladeshi-FOSS[*Awesome Bangladeshi FOSS*]
+
 
 === How to add a project?
 
