@@ -40,6 +40,12 @@ based on Arch Linux.
 |https://github.com/The-Penguins-Club/bd-startups[The-Penguins-Club/bd-startups]
 |image:https://img.shields.io/github/stars/The-Penguins-Club/bd-startups.svg?style=social&label=Stars[GitHub stars, link=“https://github.com/The-Penguins-Club/bd-startups”]
 
+|BinaryWebEngine
+|All-in-one Linux security monitoring platform (WAF, HIDS, NIDS, file integrity & ML anomaly detection) by EquiSaaS BD Open Tech Cooperative
+|Python, Go, Linux, Shell
+|https://github.com/EquiSaaS-BD/BinaryWebEngine[EquiSaaS-BD/BinaryWebEngine]
+|image:https://img.shields.io/github/stars/EquiSaaS-BD/BinaryWebEngine.svg?style=social&label=Stars[GitHub stars, link="https://github.com/EquiSaaS-BD/BinaryWebEngine"]
+
 |Campus Compass
 |Research your Dream University With Campus Compass
 |PHP, JavaScript, CSS
