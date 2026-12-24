@@ -134,6 +134,12 @@ based on Arch Linux.
 |https://github.com/modded-ubuntu/modded-ubuntu[modded-ubuntu/modded-ubuntu]
 |image:https://img.shields.io/github/stars/modded-ubuntu/modded-ubuntu.svg?style=social&label=Stars[GitHub stars, link=“https://github.com/modded-ubuntu/modded-ubuntu”]
 
+|Nabbo
+|Free Android video and audio downloader for 1,000+ sites, with playlist support and no ads or account.
+|Kotlin, Jetpack Compose, Android
+|https://github.com/saha-likhon/Nabbo[saha-likhon/Nabbo]
+|image:https://img.shields.io/github/stars/saha-likhon/Nabbo.svg?style=social&label=Stars[GitHub stars, link="https://github.com/saha-likhon/Nabbo"]  
+
 |NextLMS
 |Open source learning platform
 |ReactJS, NextJS, MongoDB, Ant Design, TailwindCSS
@@ -141,6 +147,12 @@ based on Arch Linux.
 |image:https://img.shields.io/github/stars/shakilcz/NextLMS.svg?style=social&label=Stars[GitHub stars, link=“https://github.com/shakilcz/NextLMS”]
 
 
+
+|Nokshi Keyboard
+|Free, ad-free Bengali keyboard for Android with Avro phonetic, Jatiya and Probhat layouts, themes, glide and voice typing.
+|Kotlin, Android
+|https://github.com/saha-likhon/Nokshi-Keyboard[saha-likhon/Nokshi-Keyboard]
+|image:https://img.shields.io/github/stars/saha-likhon/Nokshi-Keyboard.svg?style=social&label=Stars[GitHub stars, link="https://github.com/saha-likhon/Nokshi-Keyboard"]
 
 |Ongkon
 |Web based paint app
@@ -220,6 +232,12 @@ based on Arch Linux.
 ==== Alphabetical Order: V - Z
 |===
 |Project Name |Description |Technologies | Web presence | Star count
+
+|VEXON MUSIC
+|Free offline music player for Android with playlists, an equalizer, lyrics, bookmarks and A-B loop.
+|Kotlin, Jetpack Compose, Android
+|https://github.com/saha-likhon/VEXON-MUSIC[saha-likhon/VEXON-MUSIC]
+|image:https://img.shields.io/github/stars/saha-likhon/VEXON-MUSIC.svg?style=social&label=Stars[GitHub stars, link="https://github.com/saha-likhon/VEXON-MUSIC"]
 
 |Yal
 |YAL is Yet Another scripting Language
